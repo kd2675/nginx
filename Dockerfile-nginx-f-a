@@ -1,7 +1,7 @@
 #Dockerfile
 FROM nginx:latest
 
-RUN apk add curl
+RUN apt-get update && apt-get install -y curl && apt-get clean
 
 COPY front/config/limepiece.conf /etc/nginx/conf.d/limepiece.conf
 COPY front/config/limepiece.conf /etc/nginx/conf.d/subuk.conf
