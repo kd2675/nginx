@@ -9,5 +9,3 @@ COPY config/subuk.conf /etc/nginx/conf.d/subuk.conf
 COPY nginx.conf /etc/nginx/nginx.conf
 
 CMD ["nginx", "-g", "daemon off;"]
-
-EXPOSE 80
